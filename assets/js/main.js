@@ -553,7 +553,7 @@ const translations = {
     menuButton.setAttribute('aria-expanded', 'false');
   }
   function setLanguage(next, announce = false) {
-    if (!['en', 'bn'].includes(next)) next = 'en';
+    if (!['en', 'bn'].includes(next)) next = 'bn';
     document.documentElement.lang = next;
     document.querySelectorAll('[data-i18n]').forEach(element => {
       const entry = translations[element.dataset.i18n];
@@ -574,12 +574,12 @@ const translations = {
     document.querySelector('meta[property="og:description"]').content = metadata[next].description;
     if (activePhoto) updateDialog(activePhoto);
     if (announce) document.getElementById('language-status').textContent = next === 'bn' ? 'বাংলা ভাষা নির্বাচন করা হয়েছে।' : 'English selected.';
-    try { localStorage.setItem('garden-language', next); } catch (_) { /* Browsing with storage blocked still works. */ }
+    try { if (announce) localStorage.setItem('garden-language-choice', next); } catch (_) { /* Browsing with storage blocked still works. */ }
   }
   let savedLanguage;
-  try { savedLanguage = localStorage.getItem('garden-language'); } catch (_) {}
-  const preferredLanguage = (navigator.language || '').toLowerCase().startsWith('bn') ? 'bn' : 'en';
-  setLanguage(['en','bn'].includes(savedLanguage) ? savedLanguage : preferredLanguage);
+  try { savedLanguage = localStorage.getItem('garden-language-choice'); } catch (_) {}
+  // Start in Bengali unless the visitor explicitly chose a language.
+  setLanguage(['en','bn'].includes(savedLanguage) ? savedLanguage : 'bn');
   document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang, true)));
   menuButton.addEventListener('click', () => {
     const expanded = menuButton.getAttribute('aria-expanded') === 'true';

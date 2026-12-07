@@ -18,9 +18,9 @@ Run `python3 -m http.server 8765` in this directory, then open http://localhost:
 
 ## Edit content
 
-English content is included in the HTML for visitors without JavaScript. Each translated element has a `data-i18n` key; update the matching English and Bengali entries in the `translations` object in `assets/js/main.js`, and the English fallback in the HTML. Image descriptions and accessibility labels use `data-i18n-alt`, `data-i18n-title`, and `data-i18n-aria-label`.
+Bengali content is included in the HTML for the initial page and for visitors without JavaScript. Each translated element has a `data-i18n` key; update the matching English and Bengali entries in the `translations` object in `assets/js/main.js`, and the Bengali fallback in the HTML. Image descriptions and accessibility labels use `data-i18n-alt`, `data-i18n-title`, and `data-i18n-aria-label`.
 
-Language selection follows the browser language on the first visit and remembers the visitor’s selection when browser storage is available. Storage restrictions do not prevent language switching.
+Bengali is the default language regardless of browser language. An explicit selection of Bengali or English is remembered when browser storage is available. Earlier automatically saved browser-language values are ignored. Storage restrictions do not prevent language switching.
 
 The address and map coordinates retain the original site’s information. Travel time is not guaranteed. This is a private residence, with visits by invitation only and no commercial booking service.
 
