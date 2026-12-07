@@ -235,3 +235,12 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
 footer{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 h1[tabindex="-1"]:focus{outline:none}
 @media(max-width:650px){html[lang=bn] #back-to-top{font-size:1.125rem}}
+/* A more visible return button with a larger mobile touch target. */
+@media (max-width:650px){
+  html[lang] #back-to-top{min-width:176px;min-height:68px;padding:16px 22px;gap:12px;bottom:calc(20px + env(safe-area-inset-bottom));border:3px solid var(--forest);background:var(--gold);color:var(--forest);font-weight:600;box-shadow:0 0 0 3px var(--paper),0 6px 24px #193c2c55}
+  html[lang=en] #back-to-top{font-size:1.125rem}
+  html[lang=bn] #back-to-top{font-size:1.25rem}
+  #back-to-top .back-to-top-arrow{font-size:1.875rem}
+  html[lang] #back-to-top:hover,html[lang] #back-to-top:active{background:#f2d8ac;color:var(--forest)}
+  footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+}
