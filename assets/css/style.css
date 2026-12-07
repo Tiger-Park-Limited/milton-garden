@@ -256,3 +256,13 @@ h1[tabindex="-1"]:focus{outline:none}
   html[lang=bn] .garden-section .card h3{font-size:1.625rem;line-height:1.5;letter-spacing:normal}
   html[lang=bn] .garden-section .card p{font-size:1.1875rem;line-height:1.85}
 }
+/* A little more type size, contrast and breathing room for the family story. */
+@media (max-width:650px){
+  #about .about-grid{gap:32px}
+  #about .story .large{font-size:1.375rem;line-height:1.7;margin-bottom:28px}
+  #about .story>p+p{font-size:1.1875rem!important;line-height:1.8;color:var(--ink)}
+  #about .story-note{font-size:1.0625rem;line-height:1.75;margin-top:28px;padding:18px 20px;border-left:3px solid #8a9b74;border-radius:0 6px 6px 0;background:var(--cream)}
+  html[lang=bn] #about .story .large{font-size:1.5rem;line-height:1.8}
+  html[lang=bn] #about .story>p+p{font-size:1.25rem!important;line-height:1.9}
+  html[lang=bn] #about .story-note{font-size:1.125rem;line-height:1.85}
+}
