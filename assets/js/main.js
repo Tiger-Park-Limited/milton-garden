@@ -610,6 +610,10 @@ const translations = {
   "t152": {
     "en": "Open larger player ↗",
     "bn": "বড় প্লেয়ারে দেখুন ↗"
+  },
+  "t153": {
+    "en": "Back to top",
+    "bn": "উপরে যান"
   }
 };
 
@@ -686,6 +690,7 @@ const translations = {
     activePhoto = button;
     updateDialog(button);
     dialog.showModal();
+    updateBackToTop();
   }));
   function movePhoto(direction) {
     if (!dialog.open || !activePhoto) return;
@@ -716,6 +721,21 @@ const translations = {
   fullPhoto.addEventListener('pointercancel', () => { swipeStart = null; });
   document.getElementById('photo-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) { const bounds = dialog.getBoundingClientRect(); if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close(); } });
-  dialog.addEventListener('close', () => { if (photoOpener) photoOpener.focus(); activePhoto = null; photoOpener = null; swipeStart = null; });
+  dialog.addEventListener('close', () => { if (photoOpener) photoOpener.focus(); activePhoto = null; photoOpener = null; swipeStart = null; updateBackToTop(); });
+  const backToTop = document.getElementById('back-to-top');
+  const gardenVideo = document.getElementById('garden-video');
+  function updateBackToTop() {
+    backToTop.hidden = window.scrollY < Math.max(400, window.innerHeight * 0.75) || dialog.open || (!gardenVideo.paused && !gardenVideo.ended);
+  }
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  window.addEventListener('resize', updateBackToTop);
+  window.addEventListener('pageshow', updateBackToTop);
+  ['play', 'pause', 'ended'].forEach(event => gardenVideo.addEventListener(event, updateBackToTop));
+  backToTop.addEventListener('click', () => {
+    document.querySelector('h1').focus({ preventScroll: true });
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  });
+  updateBackToTop();
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
