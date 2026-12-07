@@ -590,6 +590,22 @@ const translations = {
   "t147": {
     "en": "Choose a song to listen on YouTube.",
     "bn": "গান শুনতে পছন্দের গানটিতে চাপুন।"
+  },
+  "t148": {
+    "en": "← Previous",
+    "bn": "← আগের ছবি"
+  },
+  "t149": {
+    "en": "Next →",
+    "bn": "পরের ছবি →"
+  },
+  "t150": {
+    "en": "Photo {current} of {total}",
+    "bn": "ছবি {current} / {total}"
+  },
+  "t151": {
+    "en": "Tap a photo to enlarge. Use the arrows or swipe to browse.",
+    "bn": "বড় করে দেখতে ছবিতে চাপুন। পরের ছবি দেখতে তীর চিহ্নে চাপুন বা ডানে-বামে সোয়াইপ করুন।"
   }
 };
 
@@ -600,6 +616,8 @@ const translations = {
   const menuButton = document.getElementById('menu-toggle');
   const dialog = document.getElementById('photo-dialog');
   let activePhoto = null;
+  let photoOpener = null;
+  const photoButtons = Array.from(document.querySelectorAll('.photo-open'));
   const metadata = {
     en: { title: 'Milton’s Garden — A Private Family Farmhouse in Sonargaon', description: 'Fruit trees, seasonal vegetables, a quiet pond, and family time in Vottopur, Sonargaon. Milton’s Garden is a private family home, visited by personal invitation only.' },
     bn: { title: 'মিল্টনস গার্ডেন — সোনারগাঁয়ে ব্যক্তিগত পারিবারিক বাগানবাড়ি', description: 'সোনারগাঁয়ের ভট্টপুরে ফলের গাছ, মৌসুমি সবজি, শান্ত পুকুর আর পরিবারের সঙ্গে সময় কাটানোর ঠিকানা। মিল্টনস গার্ডেন ব্যক্তিগত বাড়ি; শুধু ব্যক্তিগত আমন্ত্রণে আসা যায়।' }
@@ -652,14 +670,48 @@ const translations = {
     fullImage.alt = image.alt;
     document.getElementById('photo-caption').textContent = button.closest('figure').querySelector('figcaption').textContent;
     dialog.setAttribute('aria-label', fullImage.alt);
+    const formatter = new Intl.NumberFormat(document.documentElement.lang === 'bn' ? 'bn-BD' : 'en');
+    const current = formatter.format(photoButtons.indexOf(button) + 1);
+    const total = formatter.format(photoButtons.length);
+    const counter = document.getElementById('photo-counter');
+    counter.textContent = `${current} / ${total}`;
+    counter.setAttribute('aria-label', translations[counter.dataset.counterLabel][document.documentElement.lang].replace('{current}', current).replace('{total}', total));
   }
-  document.querySelectorAll('.photo-open').forEach(button => button.addEventListener('click', () => {
+  photoButtons.forEach(button => button.addEventListener('click', () => {
+    photoOpener = button;
     activePhoto = button;
     updateDialog(button);
     dialog.showModal();
   }));
+  function movePhoto(direction) {
+    if (!dialog.open || !activePhoto) return;
+    const index = (photoButtons.indexOf(activePhoto) + direction + photoButtons.length) % photoButtons.length;
+    activePhoto = photoButtons[index];
+    updateDialog(activePhoto);
+  }
+  document.getElementById('photo-prev').addEventListener('click', () => movePhoto(-1));
+  document.getElementById('photo-next').addEventListener('click', () => movePhoto(1));
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      movePhoto(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+  const fullPhoto = document.getElementById('photo-full');
+  let swipeStart = null;
+  fullPhoto.addEventListener('pointerdown', event => {
+    swipeStart = event.pointerType === 'touch' && event.isPrimary ? { x: event.clientX, y: event.clientY } : null;
+  });
+  fullPhoto.addEventListener('pointerup', event => {
+    if (!swipeStart) return;
+    const dx = event.clientX - swipeStart.x;
+    const dy = event.clientY - swipeStart.y;
+    swipeStart = null;
+    if (Math.abs(dx) >= 60 && Math.abs(dx) > Math.abs(dy) * 1.5) movePhoto(dx < 0 ? 1 : -1);
+  });
+  fullPhoto.addEventListener('pointercancel', () => { swipeStart = null; });
   document.getElementById('photo-close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) { const bounds = dialog.getBoundingClientRect(); if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close(); } });
-  dialog.addEventListener('close', () => { if (activePhoto) activePhoto.focus(); activePhoto = null; });
+  dialog.addEventListener('close', () => { if (photoOpener) photoOpener.focus(); activePhoto = null; photoOpener = null; swipeStart = null; });
   document.getElementById('year').textContent = new Date().getFullYear();
 })();

@@ -351,6 +351,9 @@
        </span>
       </a>
      </div>
+     <p class="gallery-hint" data-i18n="t151">
+      বড় করে দেখতে ছবিতে চাপুন। পরের ছবি দেখতে তীর চিহ্নে চাপুন বা ডানে-বামে সোয়াইপ করুন।
+     </p>
      <div class="gallery">
       <figure class="gallery-item gallery-item-0">
        <button aria-label="ছবি দেখুন: ফলের বাগান" class="photo-open" data-i18n-aria-label="t110" type="button">
@@ -857,13 +860,23 @@
     </span>
    </div>
   </footer>
-  <dialog id="photo-dialog">
+  <dialog aria-describedby="photo-caption" id="photo-dialog">
    <button aria-label="ছবি বন্ধ করুন" data-i18n-aria-label="t109" id="photo-close" type="button">
     ×
    </button>
-   <img alt="" id="photo-full"/>
+   <img alt="" draggable="false" id="photo-full"/>
    <p id="photo-caption">
    </p>
+   <div class="photo-nav">
+    <button data-i18n="t148" id="photo-prev" type="button">
+     ← আগের ছবি
+    </button>
+    <output aria-atomic="true" aria-live="polite" data-counter-label="t150" id="photo-counter">
+    </output>
+    <button data-i18n="t149" id="photo-next" type="button">
+     পরের ছবি →
+    </button>
+   </div>
   </dialog>
   <p aria-live="polite" class="sr-only" id="language-status" role="status">
   </p>
