@@ -112,3 +112,11 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
   html[lang=en] .intro-strip .wrap{flex-direction:column;gap:5px;font-size:1rem;line-height:1.6;padding-block:20px}
   html[lang=en] .intro-strip [aria-hidden]{display:none}
 }
+/* Keep the vector emblem clear and prominent in compact mobile headers. */
+@media (max-width:650px){
+  .brand img{width:52px;height:52px;flex-shrink:0;object-fit:contain}
+  header .brand{flex:1 1 0;min-width:0;gap:10px}
+  header .brand>span{min-width:0}
+  header .nav-actions{flex-shrink:0}
+  .nav{min-height:88px}
+}
