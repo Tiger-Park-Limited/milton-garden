@@ -277,3 +277,12 @@ h1[tabindex="-1"]:focus{outline:none}
   #top .hero-copy .private-note{font-size:1.0625rem;line-height:1.75;margin-top:28px}
   html[lang=bn] #top .hero-copy .private-note{font-size:1.125rem;line-height:1.85}
 }
+/* Large, distinct welcome actions that are comfortable to tap with a thumb. */
+@media (max-width:650px){
+  #top .hero-copy .btns{display:grid;grid-template-columns:1fr;gap:14px;max-width:440px}
+  #top .hero-copy .btns>a{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:16px 20px;border:1px solid var(--forest);border-radius:6px;font-size:1.125rem;font-weight:600;line-height:1.5;text-align:center;touch-action:manipulation}
+  html[lang=bn] #top .hero-copy .btns>a{font-size:1.25rem}
+  #top .hero-copy .btns>.text-link{background:var(--cream);color:var(--forest)}
+  #top .hero-copy .btns>.text-link:hover{background:#e6eadc}
+  #top .hero-copy .btns>.btn:hover{transform:none}
+}
