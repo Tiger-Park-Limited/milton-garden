@@ -266,3 +266,14 @@ h1[tabindex="-1"]:focus{outline:none}
   html[lang=bn] #about .story>p+p{font-size:1.25rem!important;line-height:1.9}
   html[lang=bn] #about .story-note{font-size:1.125rem;line-height:1.85}
 }
+/* A clearer welcome, with slightly larger headings and comfortable introductory copy. */
+@media (max-width:650px){
+  html[lang=en] #top h1{font-size:clamp(3.5rem,14vw,5rem);line-height:1.15}
+  html[lang=bn] #top h1{font-size:clamp(3rem,12vw,4.25rem);line-height:1.35}
+  #top .hero-copy .lead{font-size:1.25rem!important;line-height:1.75;color:var(--ink);margin:28px 0 30px}
+  html[lang=bn] #top .hero-copy .lead{font-size:1.375rem!important;line-height:1.85}
+  #top .hero-copy .eyebrow{font-size:.875rem;line-height:1.65;letter-spacing:.1em}
+  html[lang=bn] #top .hero-copy .eyebrow{font-size:.9375rem;letter-spacing:normal}
+  #top .hero-copy .private-note{font-size:1.0625rem;line-height:1.75;margin-top:28px}
+  html[lang=bn] #top .hero-copy .private-note{font-size:1.125rem;line-height:1.85}
+}
