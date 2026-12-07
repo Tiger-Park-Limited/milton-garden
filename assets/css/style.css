@@ -203,3 +203,17 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
   html[lang] .loc-info>.btn-gold{display:flex;width:100%;min-height:60px;padding:16px 22px;font-size:1.125rem;line-height:1.5;text-align:center;touch-action:manipulation}
   .loc-info>.btn-gold:focus-visible{outline:3px solid var(--paper);outline-offset:4px}
 }
+/* Larger disclosure rows with a clearly visible open/close control on phones. */
+@media (max-width:650px){
+  .faq details{border:1px solid var(--line);border-radius:8px;background:var(--paper);margin-bottom:14px;overflow:hidden}
+  .faq details:last-child{margin-bottom:0;border-bottom:1px solid var(--line)}
+  html[lang] .faq summary{min-height:88px;padding:20px 18px;gap:14px;line-height:1.6;touch-action:manipulation}
+  html[lang=en] .faq summary{font-size:1.1875rem}
+  html[lang=bn] .faq summary{font-size:1.25rem}
+  .faq summary>span:first-child{min-width:0}
+  .faq .faq-plus{display:grid;place-items:center;flex-shrink:0;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--cream);color:var(--forest);font-size:1.75rem}
+  .faq details[open] summary{background:var(--cream)}
+  .faq details[open] .faq-plus{background:var(--forest);border-color:var(--forest);color:var(--paper)}
+  .faq details p{padding:16px 18px 22px}
+  .faq summary:focus-visible{outline-offset:-4px;border-radius:8px}
+}
