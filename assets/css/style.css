@@ -244,3 +244,15 @@ h1[tabindex="-1"]:focus{outline:none}
   html[lang] #back-to-top:hover,html[lang] #back-to-top:active{background:#f2d8ac;color:var(--forest)}
   footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 }
+/* Full-width feature cards give the garden descriptions room to breathe. */
+@media (max-width:650px){
+  .garden-section .cards{grid-template-columns:1fr;gap:18px;border:0;background:transparent;overflow:visible}
+  .garden-section .card{padding:28px 24px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+  .garden-section .card-top{margin-bottom:20px}
+  .garden-section .feature-icon{font-size:3rem}
+  .garden-section .card-number{font-size:.875rem;color:var(--muted)}
+  html[lang] .garden-section .card h3{font-size:1.5rem;line-height:1.35;margin-bottom:14px}
+  html[lang] .garden-section .card p{font-size:1.125rem;line-height:1.75}
+  html[lang=bn] .garden-section .card h3{font-size:1.625rem;line-height:1.5;letter-spacing:normal}
+  html[lang=bn] .garden-section .card p{font-size:1.1875rem;line-height:1.85}
+}
