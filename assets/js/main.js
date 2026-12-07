@@ -606,6 +606,10 @@ const translations = {
   "t151": {
     "en": "Tap a photo to enlarge. Use the arrows or swipe to browse.",
     "bn": "বড় করে দেখতে ছবিতে চাপুন। পরের ছবি দেখতে তীর চিহ্নে চাপুন বা ডানে-বামে সোয়াইপ করুন।"
+  },
+  "t152": {
+    "en": "Open larger player ↗",
+    "bn": "বড় প্লেয়ারে দেখুন ↗"
   }
 };
 

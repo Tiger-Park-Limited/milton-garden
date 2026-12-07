@@ -164,3 +164,20 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
   .photo-nav button{min-width:0;padding:10px 12px}
   #photo-dialog #photo-caption{font-size:1rem;line-height:1.65;padding-top:14px}
 }
+/* Larger portrait playback and roomy video links for phone viewing. */
+.video-actions{display:none}
+@media (max-width:650px){
+  .local-film{flex-direction:column;gap:16px;align-items:center}
+  .local-film video{width:100%;max-width:420px;height:auto;aspect-ratio:9/16;max-height:75vh;max-height:75svh;object-fit:contain;border:1px solid var(--line)}
+  .local-film p{display:block;writing-mode:horizontal-tb;letter-spacing:0;font-size:1rem;line-height:1.6;text-align:center}
+  .video-actions{display:flex;width:100%;max-width:420px}
+  .video-actions .btn{width:100%;min-height:52px;touch-action:manipulation}
+  .film-link{min-height:100px;padding:20px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper);gap:16px;margin-bottom:14px;touch-action:manipulation}
+  .film-link:first-child{border-top:1px solid var(--line)}
+  .film-link>div{min-width:0}
+  .film-link .film-number{display:grid;place-items:center;flex-shrink:0;width:48px;height:48px;background:var(--forest);color:var(--paper);border-radius:50%;font-size:1rem;padding-left:3px}
+  .film-link>span:last-child{font-size:1.5rem}
+  .film-link:hover{border-color:#8a9b74}
+  .film-list .social-links{gap:16px;align-items:stretch}
+  .film-list .social-links a{display:flex;align-items:center;justify-content:center;min-height:52px;flex:1;padding:12px 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+}
