@@ -26,4 +26,4 @@ The address and map coordinates retain the original site’s information. Travel
 
 ## Publish
 
-Review the updated site, commit these files, and push to the repository’s publishing branch (`main`). GitHub Pages will publish the changes. This local copy has not been published.
+Review the updated site, commit these files, and push to the repository’s publishing branch (`main`). GitHub Pages will publish the changes. 

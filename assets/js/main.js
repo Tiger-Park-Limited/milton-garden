@@ -438,6 +438,102 @@ const translations = {
   "t109": {
     "en": "Close photo",
     "bn": "ছবি বন্ধ করুন"
+  },
+  "t110": {
+    "en": "View photo: The orchard",
+    "bn": "ছবি দেখুন: ফলের বাগান"
+  },
+  "t111": {
+    "en": "Fruit trees in the orchard",
+    "bn": "ফলের বাগানের গাছ"
+  },
+  "t112": {
+    "en": "The orchard",
+    "bn": "ফলের বাগান"
+  },
+  "t113": {
+    "en": "View photo: By the water",
+    "bn": "ছবি দেখুন: পুকুরপাড়ে"
+  },
+  "t114": {
+    "en": "Wooden boat beside the pond",
+    "bn": "পুকুরের ধারে কাঠের নৌকা"
+  },
+  "t115": {
+    "en": "By the water",
+    "bn": "পুকুরপাড়ে"
+  },
+  "t116": {
+    "en": "View photo: Sunlit greens",
+    "bn": "ছবি দেখুন: রোদে ঝলমল সবুজ"
+  },
+  "t117": {
+    "en": "Sunlight across the garden lawn and young fruit trees",
+    "bn": "বাগানের লন ও ছোট ফলের গাছে রোদের আলো"
+  },
+  "t118": {
+    "en": "Sunlit greens",
+    "bn": "রোদে ঝলমল সবুজ"
+  },
+  "t119": {
+    "en": "View photo: Along the garden path",
+    "bn": "ছবি দেখুন: বাগানের পথ ধরে"
+  },
+  "t120": {
+    "en": "Flowering plants beside a narrow garden path",
+    "bn": "বাগানের সরু পথের পাশে ফুলের গাছ"
+  },
+  "t121": {
+    "en": "Along the garden path",
+    "bn": "বাগানের পথ ধরে"
+  },
+  "t122": {
+    "en": "View photo: From the vegetable beds",
+    "bn": "ছবি দেখুন: সবজির বেডে"
+  },
+  "t123": {
+    "en": "A bed of broad green vegetable leaves",
+    "bn": "সবজির বেডে বড় বড় সবুজ পাতা"
+  },
+  "t124": {
+    "en": "From the vegetable beds",
+    "bn": "সবজির বেডে"
+  },
+  "t125": {
+    "en": "View photo: Growing side by side",
+    "bn": "ছবি দেখুন: পাশাপাশি বেড়ে ওঠা"
+  },
+  "t126": {
+    "en": "Vegetable beds and fruit trees in the garden",
+    "bn": "বাগানের সবজির বেড ও ফলের গাছ"
+  },
+  "t127": {
+    "en": "Growing side by side",
+    "bn": "পাশাপাশি বেড়ে ওঠা"
+  },
+  "t128": {
+    "en": "View photo: Care in every corner",
+    "bn": "ছবি দেখুন: প্রতি কোণে যত্ন"
+  },
+  "t129": {
+    "en": "A young fruit tree beside freshly tended garden soil",
+    "bn": "সদ্য পরিচর্যা করা মাটির পাশে ছোট ফলের গাছ"
+  },
+  "t130": {
+    "en": "Care in every corner",
+    "bn": "প্রতি কোণে যত্ন"
+  },
+  "t131": {
+    "en": "View photo: Where the garden meets the water",
+    "bn": "ছবি দেখুন: বাগান যেখানে পুকুর ছোঁয়"
+  },
+  "t132": {
+    "en": "A garden trellis with a view of the pond beyond",
+    "bn": "বাগানের মাচার ওপারে পুকুরের দৃশ্য"
+  },
+  "t133": {
+    "en": "Where the garden meets the water",
+    "bn": "বাগান যেখানে পুকুর ছোঁয়"
   }
 };
 
