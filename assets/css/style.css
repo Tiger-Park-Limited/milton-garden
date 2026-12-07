@@ -74,3 +74,41 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
   html[lang=bn] .song-detail h3{font-size:1.375rem;line-height:1.5}
   .lyric-card blockquote[lang=bn]{font-size:1.5rem;line-height:1.85}
 }
+/* Comfortable English reading sizes and touch targets on phones. */
+@media (max-width:650px){
+  html[lang=en]{--muted:#52604e}
+  html[lang=en] body{font-size:1.0625rem;line-height:1.75}
+  html[lang=en] .hero-copy .lead,
+  html[lang=en] .story>p+p{font-size:1.125rem;line-height:1.75}
+  html[lang=en] .section-head>p{font-size:1.0625rem!important;line-height:1.75}
+  html[lang=en] .visit-grid>div>p:last-child,
+  html[lang=en] .faq details p{font-size:1.0625rem;line-height:1.75}
+  html[lang=en] .story .large{font-size:1.25rem;line-height:1.65}
+  html[lang=en] .card p{font-size:1rem;line-height:1.7}
+  html[lang=en] .card h3{font-size:1.25rem;line-height:1.3}
+  html[lang=en] .faq summary{font-size:1.0625rem;line-height:1.6;padding:24px 0}
+  html[lang=en] .private-note,
+  html[lang=en] .story-note,
+  html[lang=en] .gallery figcaption,
+  html[lang=en] .map-note,
+  html[lang=en] .film-link p,
+  html[lang=en] .song-detail p,
+  html[lang=en] .song-cta,
+  html[lang=en] .song-note,
+  html[lang=en] .lyric-card figcaption,
+  html[lang=en] .footer-top>p,
+  html[lang=en] .footer-socials,
+  html[lang=en] .footer-bottom{font-size:.9375rem;line-height:1.7}
+  html[lang=en] .eyebrow,
+  html[lang=en] .hero .eyebrow,
+  html[lang=en] .loc-info dt,
+  html[lang=en] .lyric-source{font-size:.8125rem;line-height:1.65}
+  html[lang=en] .btn,
+  html[lang=en] .text-link,
+  html[lang=en] .loc-info dd{font-size:1rem;line-height:1.65}
+  html[lang=en] .language-switch button,
+  html[lang=en] .menu-toggle{font-size:.875rem;min-height:44px}
+  html[lang=en] nav{flex-wrap:wrap;justify-content:flex-start;gap:4px 22px;font-size:1rem;line-height:1.6}
+  html[lang=en] .intro-strip .wrap{flex-direction:column;gap:5px;font-size:1rem;line-height:1.6;padding-block:20px}
+  html[lang=en] .intro-strip [aria-hidden]{display:none}
+}
