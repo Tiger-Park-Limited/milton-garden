@@ -217,3 +217,13 @@ html[lang=bn] .song-detail h3{font-size:1.35rem}
   .faq details p{padding:16px 18px 22px}
   .faq summary:focus-visible{outline-offset:-4px;border-radius:8px}
 }
+/* Generous footer links that stay comfortably separated on phones. */
+@media (max-width:650px){
+  .footer-socials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%}
+  .footer-socials a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:56px;padding:14px 16px;border:1px solid #c6cebb;border-radius:6px;background:var(--cream);color:var(--forest);font-size:1rem;line-height:1.5;text-align:center;touch-action:manipulation}
+  html[lang=bn] .footer-socials a{font-size:1.0625rem}
+  .footer-socials a:hover,.footer-socials a:active{background:var(--forest);border-color:var(--forest);color:var(--paper)}
+}
+@media (max-width:420px){
+  .footer-socials{grid-template-columns:1fr}
+}
