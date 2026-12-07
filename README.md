@@ -34,3 +34,7 @@ The music section includes a short Bengali excerpt from Tagore’s “Gram Chhar
 
 - Hemanta Mukherjee: https://www.youtube.com/watch?v=WokdY5gYsIU
 - Phalguni Mookhopadhayay: https://www.youtube.com/watch?v=aUTLHpT9_Ro
+
+## Bengali typography
+
+Bengali text uses a locally hosted copy of Kalpurush, designed by Tanbin Islam Siyam. The original font is distributed unmodified from https://github.com/potasiyam/Kalpurush/tree/master/release, with its license in `assets/fonts/OFL.txt`. English uses DM Sans and Fraunces; the original Bengali lyric uses Kalpurush in both language modes.
