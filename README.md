@@ -9,7 +9,7 @@ Live site: https://tiger-park-limited.github.io/milton-garden/
 - `index.html`: page content, search metadata, and Place structured data.
 - `assets/css/style.css`: responsive layout, Bengali typography, and reduced-motion support.
 - `assets/js/main.js`: English and Bengali translations, language preference, mobile navigation, and accessible photo viewer.
-- `assets/img/`: original photos and identity assets.
+- `assets/img/`: garden photographs and the tree-and-pond logo. `logo.svg` is the editable master; PNG variants serve sharing and app icons.
 - `assets/video/pond.mp4`: original pond video, played only on request.
 
 ## Preview
@@ -27,3 +27,10 @@ The address and map coordinates retain the original site’s information. Travel
 ## Publish
 
 Review the updated site, commit these files, and push to the repository’s publishing branch (`main`). GitHub Pages will publish the changes. 
+
+## Music section
+
+The music section includes a short Bengali excerpt from Tagore’s “Gram Chhara Oi Ranga Matir Path,” attributed to Rabindranath Tagore and linked to Gitabitan, Bichitra 14 on Bengali Wikisource. The Bengali excerpt stays in its original language in both site languages. Song links open the selected performances on YouTube; no audio autoplays.
+
+- Hemanta Mukherjee: https://www.youtube.com/watch?v=WokdY5gYsIU
+- Phalguni Mookhopadhayay: https://www.youtube.com/watch?v=aUTLHpT9_Ro

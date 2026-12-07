@@ -14,3 +14,20 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;back
 @media(max-width:650px){.gallery-item-0 .photo-open img{height:100%}.hero-photo figcaption{font-size:.6rem}}
 .plant-stamp{font-size:3.7rem;line-height:1}
 @media(max-width:900px){.plant-stamp{font-size:3rem}}
+/* A small listening corner, with the original Bengali lyric in both languages. */
+.music-section{background:#f5f3e9;border-top:1px solid var(--line)}
+.music-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.lyric-card{border:1px solid #d2d9c6;border-radius:6px;padding:38px 24px;text-align:center;background:var(--paper)}
+.lyric-card>img{margin:0 auto 25px;width:64px;height:64px}
+.lyric-card blockquote{font-family:'Noto Sans Bengali',sans-serif;font-size:clamp(1.25rem,2.15vw,1.85rem);line-height:1.9;margin:0 0 20px;color:var(--forest)}
+.lyric-card figcaption{font-size:.85rem;color:var(--muted)}
+.lyric-source{display:inline-block;font-size:.68rem;color:var(--muted);margin-top:20px;text-decoration:underline;text-underline-offset:4px}
+.song-link{display:flex;gap:22px;align-items:center;border-bottom:1px solid var(--line);padding:30px 0}
+.song-link:first-child{border-top:1px solid var(--line)}
+.song-play{width:54px;height:54px;border:1px solid #a4b28e;border-radius:50%;display:grid;place-items:center;flex-shrink:0;font-size:.9rem;color:var(--forest);padding-left:3px;transition:background .2s,color .2s}
+.song-link:hover .song-play{background:var(--forest);color:var(--paper)}
+.song-detail{min-width:0}.song-detail h3{font-size:1.5rem;line-height:1.45;margin-bottom:5px;overflow-wrap:anywhere}.song-detail p{font-size:.8rem}
+.song-cta{display:block;margin-top:12px;font-size:.75rem;color:var(--forest)}.song-note{font-size:.74rem;margin-top:20px}
+html[lang=bn] .song-detail h3{font-size:1.35rem}
+@media(max-width:900px){.music-grid{gap:30px}.lyric-card{padding:30px 20px}.song-link{gap:15px}.song-detail h3{font-size:1.25rem}html[lang=bn] .song-detail h3{font-size:1.15rem}}
+@media(max-width:650px){.music-grid{grid-template-columns:1fr;gap:30px}.lyric-card{padding:30px 18px}.lyric-card blockquote{font-size:1.32rem}.song-link{padding:22px 0}.song-detail h3{font-size:1.3rem}.song-play{width:48px;height:48px}.lyric-source{font-size:.64rem}}

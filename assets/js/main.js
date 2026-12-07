@@ -534,6 +534,62 @@ const translations = {
   "t133": {
     "en": "Where the garden meets the water",
     "bn": "বাগান যেখানে পুকুর ছোঁয়"
+  },
+  "t134": {
+    "en": "Music",
+    "bn": "গান"
+  },
+  "t135": {
+    "en": "A little Rabindra Sangeet",
+    "bn": "একটু রবীন্দ্রসংগীত"
+  },
+  "t136": {
+    "en": "A song for",
+    "bn": "সবুজের পাশে"
+  },
+  "t137": {
+    "en": "a slower afternoon.",
+    "bn": "একটু গান।"
+  },
+  "t138": {
+    "en": "Songs of nature and the open sky, for a quiet moment in the garden.",
+    "bn": "প্রকৃতি আর খোলা আকাশের গান—বাগানের নিরিবিলি সময়ের সঙ্গী।"
+  },
+  "t139": {
+    "en": "— Rabindranath Tagore",
+    "bn": "— রবীন্দ্রনাথ ঠাকুর"
+  },
+  "t140": {
+    "en": "Lyric source · Gitabitan, Bichitra 14 ↗",
+    "bn": "গানের কথা · গীতবিতান, বিচিত্র ১৪ ↗"
+  },
+  "t141": {
+    "en": "Gram Chhara Oi Ranga Matir Path",
+    "bn": "গ্রামছাড়া ওই রাঙা মাটির পথ"
+  },
+  "t142": {
+    "en": "Hemanta Mukherjee",
+    "bn": "হেমন্ত মুখোপাধ্যায়"
+  },
+  "t143": {
+    "en": "Listen on YouTube ↗",
+    "bn": "ইউটিউবে শুনুন ↗"
+  },
+  "t144": {
+    "en": "Akash Bhora Surjo Tara",
+    "bn": "আকাশ ভরা সূর্য-তারা"
+  },
+  "t145": {
+    "en": "Phalguni Mookhopadhayay",
+    "bn": "ফাল্গুনী মুখোপাধ্যায়"
+  },
+  "t146": {
+    "en": "Listen on YouTube ↗",
+    "bn": "ইউটিউবে শুনুন ↗"
+  },
+  "t147": {
+    "en": "Choose a song to listen on YouTube.",
+    "bn": "গান শুনতে পছন্দের গানটিতে চাপুন।"
   }
 };
 
