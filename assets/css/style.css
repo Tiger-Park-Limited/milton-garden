@@ -32,3 +32,45 @@ header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;back
 html[lang=bn] .song-detail h3{font-size:1.35rem}
 @media(max-width:900px){.music-grid{gap:30px}.lyric-card{padding:30px 20px}.song-link{gap:15px}.song-detail h3{font-size:1.25rem}html[lang=bn] .song-detail h3{font-size:1.15rem}}
 @media(max-width:650px){.music-grid{grid-template-columns:1fr;gap:30px}.lyric-card{padding:30px 18px}.lyric-card blockquote{font-size:1.32rem}.song-link{padding:22px 0}.song-detail h3{font-size:1.3rem}.song-play{width:48px;height:48px}.lyric-source{font-size:.64rem}}
+/* Give Kalpurush comfortable reading sizes and room for Bengali vowel marks on phones. */
+@media (max-width:650px){
+  html[lang=bn]{--muted:#52604e}
+  html[lang=bn] body{font-size:1.125rem;line-height:1.85}
+  html[lang=bn] .hero-copy .lead,
+  html[lang=bn] .story>p+p,
+  html[lang=bn] .section-head>p,
+  html[lang=bn] .visit-grid>div>p:last-child,
+  html[lang=bn] .faq details p{font-size:1.125rem!important;line-height:1.85}
+  html[lang=bn] .story .large{font-size:1.25rem;line-height:1.8}
+  html[lang=bn] .card p{font-size:1.0625rem;line-height:1.85}
+  html[lang=bn] .card h3{font-size:1.25rem;line-height:1.5}
+  html[lang=bn] .faq summary{font-size:1.125rem;line-height:1.65;padding:24px 0}
+  html[lang=bn] .private-note,
+  html[lang=bn] .story-note,
+  html[lang=bn] .gallery figcaption,
+  html[lang=bn] .map-note,
+  html[lang=bn] .film-link p,
+  html[lang=bn] .song-detail p,
+  html[lang=bn] .song-cta,
+  html[lang=bn] .song-note,
+  html[lang=bn] .lyric-card figcaption,
+  html[lang=bn] .footer-top>p,
+  html[lang=bn] .footer-socials,
+  html[lang=bn] .footer-bottom{font-size:1rem;line-height:1.75}
+  html[lang=bn] .eyebrow,
+  html[lang=bn] .hero .eyebrow,
+  html[lang=bn] .loc-info dt,
+  html[lang=bn] .lyric-source{font-size:.875rem;line-height:1.7}
+  html[lang=bn] .btn,
+  html[lang=bn] .text-link,
+  html[lang=bn] .loc-info dd{font-size:1.0625rem;line-height:1.7}
+  html[lang=bn] .brand{font-size:1.125rem}
+  html[lang=bn] .brand small{font-size:.6rem;line-height:1.5}
+  html[lang=bn] .language-switch button,
+  html[lang=bn] .menu-toggle{font-size:.9375rem;min-height:44px}
+  html[lang=bn] nav{flex-wrap:wrap;justify-content:flex-start;gap:4px 22px;font-size:1rem;line-height:1.6}
+  html[lang=bn] .intro-strip .wrap{flex-direction:column;gap:5px;font-size:1rem;line-height:1.6;padding-block:20px}
+  html[lang=bn] .intro-strip [aria-hidden]{display:none}
+  html[lang=bn] .song-detail h3{font-size:1.375rem;line-height:1.5}
+  .lyric-card blockquote[lang=bn]{font-size:1.5rem;line-height:1.85}
+}
